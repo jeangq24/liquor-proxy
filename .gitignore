@@ -1,0 +1,28 @@
+# Dependencies
+**/node_modules/
+
+# Build
+**/dist/
+**/build/
+**/.next/
+**/.turbo/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+.tmp/
+.temp/
+tmp/
+
+# Package managers
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
